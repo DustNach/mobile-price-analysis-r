@@ -1,0 +1,27 @@
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Output files
+*.png
+*.jpg
+*.html
+*.pdf
+
+# Data
+*.csv
+*.tsv
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
